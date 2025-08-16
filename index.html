@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SafeHead - Smart Detection</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo"><img class="img" src="./images/logo.png" alt="SafeHead"></div>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+  </header>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Safety Helmet Detection System</h2>
+      <p style="text-align: justify" >The Safety Helmet Detection System uses AI and computer vision to automatically detect whether a person is wearing a safety helmet. It enhances workplace safety by monitoring real-time video and alerting in case of violations.</p>
+     <a href="#start" class="btn">Get Started</a>
+    </div>
+  </section>
+  <!-- How It Works -->
+  <section class="how-it-works">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <i class="fa-solid fa-image"></i>
+        <h4>Choose Image</h4>
+        <p>Take live photo or upload an image.</p>
+      </div>
+      <div class="step">
+        <i class="fa-solid fa-microchip"></i>
+        <h4>Smart Detection</h4>
+        <p >AI scans the image to check safety gear.</p>
+      </div>
+      <div class="step">
+        <i class="fa-solid fa-circle-check"></i>
+        <h4>Get Your Result</h4>
+        <p>See if mask, gloves and goggles are worn.</p>
+      </div>
+    </div>
+  </section>
+  <!-- Upload Section -->
+  <section id="start"class="upload">
+    <h2>Input Image</h2>
+    <div class="upload-actions">
+      <button class="btn-secondary" id="cameraBtn">Take Picture</button>
+      <button class="btn-secondary" id="uploadBtn">Upload Image</button>
+    <video id="webcam" autoplay playsinline width="300" style="display:none; margin-top: 10px;"></video>
+    <canvas id="canvas" style="display:none;"></canvas>
+    </div>
+    <div class="upload-box">
+      <i class="fa-solid fa-image fa-3x"></i>
+      <p style="text-align: justify">
+        The Safety Helmet Detection System uses AI and computer vision to automatically detect whether a person is wearing a safety helmet. It enhances workplace safety by monitoring real-time video and alerting in case of violations.
+      </p>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="footer">
+    © 2025 SafetyLens — All rights reserved
+  </footer>
+  <!-- Load TensorFlow.js -->
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.9.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
